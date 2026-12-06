@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "516157497517",
+    "project_id": "aplicaciondragonball",
+    "storage_bucket": "aplicaciondragonball.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516157497517:android:fb3064bdb39dd3b6406624",
+        "android_client_info": {
+          "package_name": "com.example.aplicacion_androidpojo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDllSR9n1Cq_eBBhUcLkHMppKZcfSWvZyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
