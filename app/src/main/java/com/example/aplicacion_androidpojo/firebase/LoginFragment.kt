@@ -52,6 +52,7 @@ class LoginFragment : Fragment() {
         }
 
         binding.tvForgotPassword.setOnClickListener {
+            recuperarPassword()
         }
     }
 
@@ -142,6 +143,47 @@ class LoginFragment : Fragment() {
                 }
             }
     }
+
+
+    private fun recuperarPassword() {
+
+        val email = binding.etLoginEmail.text.toString().trim()
+
+        if (email.isEmpty()) {
+            Toast.makeText(
+                requireContext(),
+                "Introduce tu correo electrónico",
+                Toast.LENGTH_SHORT
+            ).show()
+            return
+        }
+
+        auth.sendPasswordResetEmail(email)
+            .addOnCompleteListener { task ->
+
+                val currentBinding =
+                    _binding ?: return@addOnCompleteListener
+
+                if (task.isSuccessful) {
+
+                    Toast.makeText(
+                        currentBinding.root.context,
+                        "Se ha enviado un correo para restablecer tu contraseña",
+                        Toast.LENGTH_LONG
+                    ).show()
+
+                } else {
+
+                    Toast.makeText(
+                        currentBinding.root.context,
+                        "No se pudo enviar el correo. Inténtalo de nuevo.",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
+            }
+    }
+
+
 
     override fun onDestroyView() {
         super.onDestroyView()
