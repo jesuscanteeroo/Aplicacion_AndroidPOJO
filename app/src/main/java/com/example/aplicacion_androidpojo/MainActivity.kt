@@ -1,4 +1,3 @@
-
 package com.example.aplicacion_androidpojo
 
 import android.content.Intent
@@ -10,6 +9,7 @@ import android.widget.LinearLayout
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import androidx.appcompat.widget.Toolbar
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.example.aplicacion_androidpojo.firebase.LoginActivity
@@ -25,7 +25,11 @@ class MainActivity : AppCompatActivity() {
         enableEdgeToEdge()
 
         setContentView(R.layout.activity_main)
-        setSupportActionBar(findViewById(R.id.toolbar))
+
+        val toolbar = findViewById<Toolbar>(R.id.toolbar)
+        setSupportActionBar(toolbar)
+        supportActionBar?.setDisplayShowTitleEnabled(false)
+        toolbar.title = ""
 
         PersonajeRepository.cargarPersonajes(this)
 
@@ -93,6 +97,7 @@ class MainActivity : AppCompatActivity() {
             else -> super.onOptionsItemSelected(item)
         }
     }
+
     fun mostrarInicio() {
 
         val horizontal = findViewById<View>(R.id.contenedorHorizontal)

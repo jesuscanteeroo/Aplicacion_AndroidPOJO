@@ -10,9 +10,7 @@
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="48dp"
-        android:background="@color/db_orange"
-        app:title="Menu Dragon Ball"
-        app:titleTextColor="@android:color/white"
+        android:background="@android:color/transparent"
         app:popupTheme="@style/MiMenuChico" />
 
     <FrameLayout
