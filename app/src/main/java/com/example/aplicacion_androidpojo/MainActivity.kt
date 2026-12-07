@@ -1,6 +1,7 @@
 
 package com.example.aplicacion_androidpojo
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.Menu
 import android.view.MenuItem
@@ -11,6 +12,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.aplicacion_androidpojo.firebase.LoginActivity
 import com.example.aplicacion_androidpojo.fragments.HorizontalFragment
 import com.example.aplicacion_androidpojo.fragments.VerticalFragment
 import com.example.aplicacion_androidpojo.repository.PersonajeRepository
@@ -71,13 +73,20 @@ class MainActivity : AppCompatActivity() {
             }
 
             R.id.menu_cerrar_sesion -> {
+
                 Toast.makeText(
                     this,
-                    "Sesión cerrada",
+                    "Sesión cerrada correctamente",
                     Toast.LENGTH_SHORT
                 ).show()
 
-                finish()
+                val intent = Intent(this, LoginActivity::class.java)
+
+                intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or
+                        Intent.FLAG_ACTIVITY_CLEAR_TASK
+
+                startActivity(intent)
+
                 true
             }
 
