@@ -5,13 +5,31 @@
     android:orientation="vertical"
     android:padding="8dp">
 
-    <ImageView
-        android:id="@+id/imgCabecera"
+    <FrameLayout
         android:layout_width="match_parent"
-        android:layout_height="150dp"
-        android:src="@drawable/cabecera_dragon_ball"
-        android:scaleType="centerCrop"
-        android:contentDescription="Cabecera de Dragon Ball" />
+        android:layout_height="150dp">
+
+        <ImageView
+            android:id="@+id/imgCabecera"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/cabecera_dragon_ball"
+            android:scaleType="centerCrop"
+            android:contentDescription="Cabecera de Dragon Ball" />
+
+        <ImageButton
+            android:id="@+id/btnMenu"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="top|end"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_menu"
+            android:contentDescription="Abrir menú"
+            android:padding="12dp"
+            android:scaleType="centerInside"
+            android:tint="@android:color/black" />
+
+    </FrameLayout>
 
     <TextView
         android:layout_width="match_parent"
@@ -29,5 +47,3 @@
         android:layout_weight="1" />
 
 </LinearLayout>
-
-

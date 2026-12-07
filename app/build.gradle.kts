@@ -47,11 +47,10 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
     implementation("com.github.bumptech.glide:glide:4.16.0")
-
-    // FIREBASE
+    implementation(libs.androidx.navigation.fragment)
+    implementation(libs.androidx.navigation.ui)
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.auth)
-
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)

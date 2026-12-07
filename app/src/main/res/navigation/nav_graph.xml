@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/inicioFragment">
+
+    <fragment
+        android:id="@+id/inicioFragment"
+        android:name="com.example.aplicacion_androidpojo.fragments.InicioFragment"
+        android:label="Inicio">
+
+        <action
+            android:id="@+id/action_inicioFragment_to_verticalFragment"
+            app:destination="@id/verticalFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/verticalFragment"
+        android:name="com.example.aplicacion_androidpojo.fragments.VerticalFragment"
+        android:label="Personajes" />
+
+</navigation>
+
+

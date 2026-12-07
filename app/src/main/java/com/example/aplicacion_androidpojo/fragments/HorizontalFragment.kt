@@ -9,7 +9,6 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.aplicacion_androidpojo.R
 import com.example.aplicacion_androidpojo.adapters.PersonajeHorizontalAdapter
 import com.example.aplicacion_androidpojo.databinding.FragmentHorizontalBinding
-import com.example.aplicacion_androidpojo.models.Personaje
 import com.example.aplicacion_androidpojo.repository.PersonajeRepository
 
 class HorizontalFragment : Fragment() {
@@ -48,10 +47,17 @@ class HorizontalFragment : Fragment() {
 
         bindingHorizontal!!.recyclerHorizontal.adapter =
             PersonajeHorizontalAdapter(listaPersonajes)
+
+        registerForContextMenu(bindingHorizontal!!.btnMenu)
+
+        bindingHorizontal!!.btnMenu.setOnClickListener {
+            it.showContextMenu()
+        }
     }
 
     override fun onDestroyView() {
         super.onDestroyView()
+
         bindingHorizontal = null
     }
 }

@@ -35,6 +35,18 @@ class VerticalFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+        val esPantallaPersonajes =
+            parentFragment !is InicioFragment
+
+        binding!!.btnMenu.visibility =
+            if (esPantallaPersonajes) View.VISIBLE else View.GONE
+
+        binding!!.btnMenu.setOnClickListener {
+            it.showContextMenu()
+        }
+
+        registerForContextMenu(binding!!.btnMenu)
+
         PersonajeRepository.cargarPersonajes(requireContext())
 
         adapter = PersonajeVerticalAdapter(

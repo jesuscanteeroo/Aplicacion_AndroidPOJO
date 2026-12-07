@@ -5,17 +5,35 @@
     android:orientation="vertical"
     android:padding="2dp">
 
-    <ImageButton
-        android:id="@+id/btnAnadirPersonaje"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:layout_gravity="end"
-        android:background="@android:color/transparent"
-        android:backgroundTint="@null"
-        android:src="@drawable/ic_add"
-        android:contentDescription="Añadir personaje"
-        android:scaleType="center"
-        android:padding="8dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btnMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_menu"
+            android:contentDescription="Abrir menú"
+            android:scaleType="center"
+            android:padding="8dp"
+            android:tint="@android:color/black" />
+
+        <ImageButton
+            android:id="@+id/btnAnadirPersonaje"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@android:color/transparent"
+            android:backgroundTint="@null"
+            android:src="@drawable/ic_add"
+            android:contentDescription="Añadir personaje"
+            android:scaleType="center"
+            android:padding="8dp" />
+
+    </LinearLayout>
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerVertical"
@@ -24,5 +42,4 @@
         android:layout_weight="1" />
 
 </LinearLayout>
-
 
