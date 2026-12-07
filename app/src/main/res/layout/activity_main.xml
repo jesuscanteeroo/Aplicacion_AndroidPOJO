@@ -6,13 +6,6 @@
     android:layout_height="match_parent"
     android:orientation="vertical">
 
-    <androidx.appcompat.widget.Toolbar
-        android:id="@+id/toolbar"
-        android:layout_width="match_parent"
-        android:layout_height="48dp"
-        android:background="@android:color/transparent"
-        app:popupTheme="@style/MiMenuChico" />
-
     <FrameLayout
         android:id="@+id/contenedorHorizontal"
         android:layout_width="match_parent"
