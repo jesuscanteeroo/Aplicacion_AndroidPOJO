@@ -82,7 +82,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="Si no cuenta con una cuenta pulse aqui para registrarse"
+            android:text="Registrarse Con Cuenta No Logueada"
             android:textColor="#6049A5" />
 
     </LinearLayout>

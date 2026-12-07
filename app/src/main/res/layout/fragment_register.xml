@@ -89,7 +89,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="Si cuenta con una cuenta registrada pulse aqui para iniciar sesion"
+            android:text="Iniciar Sesion con Cuenta Logueada"
             android:textColor="#6049A5" />
 
     </LinearLayout>
